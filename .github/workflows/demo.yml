@@ -1,0 +1,14 @@
+name: GitHub Actions Demo
+on: [push]
+jobs:
+  Explore-GitHub-Actions:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "🎉 工作流被 ${{ github.event_name }} 事件触发"
+      - run: echo "🐧 运行在 GitHub 托管的 ${{ runner.os }} 服务器上"
+      - run: echo "🔎 仓库是 ${{ github.repository }}，分支是 ${{ github.ref }}"
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+      - name: 列出仓库文件
+        run: ls ${{ github.workspace }}
+      - run: echo "🍏 任务状态：${{ job.status }}"
