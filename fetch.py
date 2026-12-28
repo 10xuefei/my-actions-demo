@@ -1,33 +1,57 @@
 import datetime
 import requests
 
-HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+}
 
 def get_weibo():
-    r = requests.get("https://weibo.com/ajax/side/hotSearch", headers=HEADERS, timeout=15)
+    # 换移动端热榜接口
+    url = "https://m.weibo.cn/api/container/getIndex?containerid=106003type%3D25%26t%3D3%26disable_hot%3D1%26filter_type%3Drealtimehot"
+    h = {**HEADERS, "Referer": "https://m.weibo.cn/"}
+    r = requests.get(url, headers=h, timeout=15)
     r.raise_for_status()
-    items = r.json().get("data", {}).get("realtime", [])[:20]
-    return [(x.get("word", ""), x.get("num", 0), f"https://s.weibo.com/weibo?q={x.get('word','')}") for x in items]
+    cards = r.json().get("data", {}).get("cards", [])
+    res = []
+    for c in cards:
+        for item in c.get("card_group", []):
+            if item.get("desc"):
+                word = item.get("desc", "")
+                hot = item.get("desc_extr", "")
+                res.append((word, hot, f"https://s.weibo.com/weibo?q={word}"))
+    return res[:20]
 
 def get_zhihu():
-    r = requests.get("https://www.zhihu.com/api/v3/feed/topstory/hot-lists/total?limit=20", headers=HEADERS, timeout=15)
+    url = "https://api.zhihu.com/topstory/hot-list"
+    h = {**HEADERS, "Referer": "https://www.zhihu.com/hot"}
+    r = requests.get(url, headers=h, timeout=15)
     r.raise_for_status()
     items = r.json().get("data", [])
     res = []
     for x in items:
         t = x.get("target", {})
-        res.append((t.get("title", ""), t.get("detail_text", ""), t.get("url", "")))
-    return res
+        title = t.get("title", "")
+        url2 = t.get("url", "").replace("api.zhihu.com/questions", "www.zhihu.com/question")
+        detail = t.get("metrics", "")
+        res.append((title, detail, url2))
+    return res[:20]
 
 def get_baidu():
-    r = requests.get("https://top.baidu.com/api/board?platform=wise&tab=realtime", headers=HEADERS, timeout=15)
+    url = "https://top.baidu.com/board?tab=realtime"
+    h = {**HEADERS, "Referer": "https://top.baidu.com/"}
+    r = requests.get(url, headers=h, timeout=15)
     r.raise_for_status()
-    cards = r.json().get("data", {}).get("cards", [])
-    res = []
-    if cards:
-        for x in cards[0].get("content", [])[:20]:
-            res.append((x.get("word", ""), x.get("hotScore", ""), x.get("url", "")))
-    return res
+    # 从 HTML 里正则抓
+    import re, json
+    m = re.search(r'<!--s-data:(.*?)-->', r.text)
+    if m:
+        data = json.loads(m.group(1))
+        items = data.get("data", {}).get("cards", [])[0].get("content", [])
+        res = [(x.get("word", ""), x.get("hotScore", ""), x.get("url", "")) for x in items[:20]]
+        return res
+    return []
 
 def get_toutiao():
     r = requests.get("https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc", headers=HEADERS, timeout=15)
