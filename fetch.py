@@ -8,20 +8,18 @@ HEADERS = {
 }
 
 def get_weibo():
-    # 换移动端热榜接口
-    url = "https://m.weibo.cn/api/container/getIndex?containerid=106003type%3D25%26t%3D3%26disable_hot%3D1%26filter_type%3Drealtimehot"
-    h = {**HEADERS, "Referer": "https://m.weibo.cn/"}
-    r = requests.get(url, headers=h, timeout=15)
+    # 换成公开热榜聚合接口，比微博原生接口稳
+    url = "https://api.vvhan.com/api/hotlist/wbHot"
+    r = requests.get(url, headers=HEADERS, timeout=15)
     r.raise_for_status()
-    cards = r.json().get("data", {}).get("cards", [])
+    data = r.json().get("data", [])
     res = []
-    for c in cards:
-        for item in c.get("card_group", []):
-            if item.get("desc"):
-                word = item.get("desc", "")
-                hot = item.get("desc_extr", "")
-                res.append((word, hot, f"https://s.weibo.com/weibo?q={word}"))
-    return res[:20]
+    for x in data[:20]:
+        title = x.get("title", "")
+        hot = x.get("hot", "")
+        url2 = x.get("url", "")
+        res.append((title, hot, url2))
+    return res
 
 def get_zhihu():
     url = "https://api.zhihu.com/topstory/hot-list"
@@ -43,7 +41,6 @@ def get_baidu():
     h = {**HEADERS, "Referer": "https://top.baidu.com/"}
     r = requests.get(url, headers=h, timeout=15)
     r.raise_for_status()
-    # 从 HTML 里正则抓
     import re, json
     m = re.search(r'<!--s-data:(.*?)-->', r.text)
     if m:
