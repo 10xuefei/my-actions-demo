@@ -5,6 +5,9 @@ FEEDS = {
     "36氪": "https://36kr.com/feed",
     "少数派": "https://sspai.com/feed",
     "虎嗅": "https://www.huxiu.com/rss/0.xml",
+    "澎湃新闻": "https://www.thepaper.cn/rss_newsList.jsp",
+    "阮一峰博客": "https://www.ruanyifeng.com/blog/atom.xml",
+}
 }
 
 def main():
