@@ -8,7 +8,6 @@ FEEDS = {
     "澎湃新闻": "https://www.thepaper.cn/rss_newsList.jsp",
     "阮一峰博客": "https://www.ruanyifeng.com/blog/atom.xml",
 }
-}
 
 def main():
     now = datetime.datetime.utcnow() + datetime.timedelta(hours=8)
