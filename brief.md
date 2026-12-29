@@ -1,4 +1,4 @@
-# 每日选题简报 2026-12-29 14:59 (北京时间)
+# 每日选题简报 2026-12-29 22:29 (北京时间)
 
 ## 36氪
 
@@ -6,6 +6,10 @@
 
 ## 少数派
 
+- [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
+  - 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon
+- [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
+  - 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href="https://sspai.com/post/121807" target="_blank">查看全文</a>
 - [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
   - 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href="https://sspai.com/post/120982" target="_blank">查看全文</a>
 - [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
@@ -22,22 +26,29 @@
   - AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href="https://sspai.com/post/121442" target="_blank">查看全文</a>
 - [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
   - 我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href="https://sspai.com/post/121563" target="_blank">查看全文</a>
-- [本周看什么 | 最近值得一看的 10 部作品](https://sspai.com/post/121577)
-  - ☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href="https:/
-- [城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)
-  - 2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href="https:/
 
 ## 虎嗅
 
-- [卫星互联网百亿投入，千帆竞发何以物有所值？](https://www.huxiu.com/article/4918021.html?f=rss)
-- [拓竹“小作文”，撼不动仲裁裁决](https://www.huxiu.com/article/4918018.html?f=rss)
-- [谁在抄底超市？超市这门老生意，又被互联网盯上了](https://www.huxiu.com/article/4917640.html?f=rss)
-  - 互联网巨头扎堆进场超市老生意
-- [人形机器人量产前夜，关节模组正在迎来一场变化](https://www.huxiu.com/article/4918011.html?f=rss)
-- [火腿肠巨头下场抢炸货摊生意：明档现炸，一根超长里脊成头牌](https://www.huxiu.com/article/4918008.html?f=rss)
-- [四川军哥：骑摩托车闯非洲22年，资助近百名中非孩子读书](https://www.huxiu.com/article/4918009.html?f=rss)
-- [2027：AI十倍加速](https://www.huxiu.com/article/4917983.html?f=rss)
-  - 技术能力如何重新分配劳动、资本和组织优势
-- [看DAO2027](https://www.huxiu.com/article/4918000.html?f=rss)
-- [一场所有人都认为自己赢了的选举](https://www.huxiu.com/article/4917996.html?f=rss)
-- [赶在1月3日前袭击古巴，特朗普想打出一场怎样的政治豪赌？](https://www.huxiu.com/article/4917995.html?f=rss)
+- [茅台带头，头部酒企高喊“全面向C”，传统经销商正被边缘化？](https://www.huxiu.com/article/4918202.html?f=rss)
+- [关于2027年教培行业的几点预测](https://www.huxiu.com/article/4918201.html?f=rss)
+- [爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了](https://www.huxiu.com/article/4918197.html?f=rss)
+- [美国打击古巴推升地缘风险，能源市场会受到多大冲击？](https://www.huxiu.com/article/4918199.html?f=rss)
+- [《美顺与长生》，谁在为“嫁傻子”感动？](https://www.huxiu.com/article/4918195.html?f=rss)
+- [爱美客争夺“童颜针”的代价：赔偿3.31亿元](https://www.huxiu.com/article/4918194.html?f=rss)
+- [用户与AI聊黄，经营者责任几何](https://www.huxiu.com/article/4918193.html?f=rss)
+- [印度反倾销大棒，挥向中国手机壳](https://www.huxiu.com/article/4918191.html?f=rss)
+- [“国产奶粉第一股”迎80后女董事长，国资入主能否扭转经营困局？](https://www.huxiu.com/article/4918190.html?f=rss)
+- [换帅和重组，2026年运动品牌在寻找怎样的管理者？](https://www.huxiu.com/article/4918188.html?f=rss)
+
+## 澎湃新闻
+
+- 暂无数据
+
+## 阮一峰博客
+
+- [科技爱好者周刊（第 425 期）：数学末日](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html)
+  - 这里记录每周值得分享的科技内容，周五发布。...
+- [科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html)
+  - 这里记录每周值得分享的科技内容，周五发布。...
+- [科技爱好者周刊（第 423 期）：密码学发生了什么事](http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html)
+  - 这里记录每周值得分享的科技内容，周五发布。...
