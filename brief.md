@@ -1,4 +1,4 @@
-# 每日选题简报 2026-12-29 22:29 (北京时间)
+# 每日选题简报 2026-12-30 15:03 (北京时间)
 
 ## 36氪
 
@@ -6,8 +6,14 @@
 
 ## 少数派
 
+- [《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)
+  - 少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。<a href="https://sspai.com/post/121876" target="_blank">查看全文</a>
+- [App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
+  - 你可以像 Vim 一样切换模式后操作操作光标，像 Emacs 一样直接使用组合键快速移动。<a href="https://sspai.com/post/121562" target="_blank">查看全文</a>
+- [派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
+  - 腾讯推出个人 AI 助手小元，腾势 Z 纯电跑车正式上市等。<a href="https://sspai.com/post/121914" target="_blank">查看全文</a>
 - [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
-  - 除了首页时间流和侧栏的精选展位，少数派 Matrix 社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启 Matrix 周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。 上周社区速递：社区速递 171｜iPhon
+  - 除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href="https:/
 - [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
   - 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href="https://sspai.com/post/121807" target="_blank">查看全文</a>
 - [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
@@ -20,25 +26,21 @@
   - 去感受另一种教育，去成就另一种人。<a href="https://sspai.com/post/121710" target="_blank">查看全文</a>
 - [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
   - 突破通用控制限制，让三指手势也能传递。<a href="https://sspai.com/post/121230" target="_blank">查看全文</a>
-- [派早报：国补带动销售超 2.4 万亿，将优化实施机制](https://sspai.com/post/121734)
-  - <p>国补带动销售超 2.4 万亿，将优化实施机制</p><p>黄仁勋称英伟达将成为前沿模型公司</p><p>北京移动默认关闭境外来电与短信接收功能</p><p>黑客借 AI 攻击银企直联账户，有企业被盗数百万元</p><p>央行发布多用途
-- [都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？](https://sspai.com/post/121442)
-  - AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己<a href="https://sspai.com/post/121442" target="_blank">查看全文</a>
-- [99 元，给新的一年留一点惊喜](https://sspai.com/post/121563)
-  - 我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。<a href="https://sspai.com/post/121563" target="_blank">查看全文</a>
 
 ## 虎嗅
 
-- [茅台带头，头部酒企高喊“全面向C”，传统经销商正被边缘化？](https://www.huxiu.com/article/4918202.html?f=rss)
-- [关于2027年教培行业的几点预测](https://www.huxiu.com/article/4918201.html?f=rss)
-- [爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了](https://www.huxiu.com/article/4918197.html?f=rss)
-- [美国打击古巴推升地缘风险，能源市场会受到多大冲击？](https://www.huxiu.com/article/4918199.html?f=rss)
-- [《美顺与长生》，谁在为“嫁傻子”感动？](https://www.huxiu.com/article/4918195.html?f=rss)
-- [爱美客争夺“童颜针”的代价：赔偿3.31亿元](https://www.huxiu.com/article/4918194.html?f=rss)
-- [用户与AI聊黄，经营者责任几何](https://www.huxiu.com/article/4918193.html?f=rss)
-- [印度反倾销大棒，挥向中国手机壳](https://www.huxiu.com/article/4918191.html?f=rss)
-- [“国产奶粉第一股”迎80后女董事长，国资入主能否扭转经营困局？](https://www.huxiu.com/article/4918190.html?f=rss)
-- [换帅和重组，2026年运动品牌在寻找怎样的管理者？](https://www.huxiu.com/article/4918188.html?f=rss)
+- [存储不再随行就市：现货跌27%，押金排队到2033年](https://www.huxiu.com/article/4918387.html?f=rss)
+- [华尔街：明年AI赢家要变](https://www.huxiu.com/article/4918386.html?f=rss)
+- [贾可：马拉松计时车上的车钥匙难题](https://www.huxiu.com/article/4918382.html?f=rss)
+- [偏离市场预期的墨西哥利率调整政策下的汇率波动及其走势分析](https://www.huxiu.com/article/4918381.html?f=rss)
+- [Anthropic为何如此敌视中国？](https://www.huxiu.com/article/4918379.html?f=rss)
+- [Astra还在位，GPT-Ada和Claude 5.6又炸场，大模型天天都有“新王登基”](https://www.huxiu.com/article/4916299.html?f=rss)
+  - “保质期”越来越短
+- [实测Codex 应用预览：不用Mac，我在iPhone Duo 上复刻了iPod](https://www.huxiu.com/article/4918376.html?f=rss)
+- [2026地铁里程大洗牌，19城地铁“上新”](https://www.huxiu.com/article/4918373.html?f=rss)
+- [财政支出如何转化为居民的收入？](https://www.huxiu.com/article/4917668.html?f=rss)
+  - 关键词:有效、政府投资、转移支出、零基预算
+- [鸿茅药酒，不良反应“尚不明确”](https://www.huxiu.com/article/4918368.html?f=rss)
 
 ## 澎湃新闻
 
