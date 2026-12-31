@@ -1,4 +1,4 @@
-# 每日选题简报 2026-12-30 15:03 (北京时间)
+# 每日选题简报 2026-12-31 15:07 (北京时间)
 
 ## 36氪
 
@@ -6,6 +6,14 @@
 
 ## 少数派
 
+- [城市漫游指南：在神户、在山与海之间散步](https://sspai.com/post/121822)
+  - 从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...<a href="https:/
+- [派早报：阿里巴巴推出 Qwen 系列新款模型等](https://sspai.com/post/121983)
+  - deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。<a href="https://sspai.com/post/121983" target="_blank">查看全文</a>
+- [抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道](https://sspai.com/post/121517)
+  - Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href="https:/
+- [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)
+  - 分享 2026 年让你念念不忘的作品，为你心中的它颁个奖。<a href="https://sspai.com/post/121770" target="_blank">查看全文</a>
 - [《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)
   - 少数派《明日公园》播客特辑目前已经在各主流平台上线，在播客平台搜索「明日公园」即可订阅收听。<a href="https://sspai.com/post/121876" target="_blank">查看全文</a>
 - [App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
@@ -18,29 +26,20 @@
   - 和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。<a href="https://sspai.com/post/121807" target="_blank">查看全文</a>
 - [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
   - 我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。<a href="https://sspai.com/post/120982" target="_blank">查看全文</a>
-- [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
-  - 少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ...<a href="https:/
-- [派评 | 近期值得关注的 App](https://sspai.com/post/121804)
-  - >下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href="https://sspai.com/post/121804" target="_blank">查看全文</a>
-- [教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)
-  - 去感受另一种教育，去成就另一种人。<a href="https://sspai.com/post/121710" target="_blank">查看全文</a>
-- [一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势](https://sspai.com/post/121230)
-  - 突破通用控制限制，让三指手势也能传递。<a href="https://sspai.com/post/121230" target="_blank">查看全文</a>
 
 ## 虎嗅
 
-- [存储不再随行就市：现货跌27%，押金排队到2033年](https://www.huxiu.com/article/4918387.html?f=rss)
-- [华尔街：明年AI赢家要变](https://www.huxiu.com/article/4918386.html?f=rss)
-- [贾可：马拉松计时车上的车钥匙难题](https://www.huxiu.com/article/4918382.html?f=rss)
-- [偏离市场预期的墨西哥利率调整政策下的汇率波动及其走势分析](https://www.huxiu.com/article/4918381.html?f=rss)
-- [Anthropic为何如此敌视中国？](https://www.huxiu.com/article/4918379.html?f=rss)
-- [Astra还在位，GPT-Ada和Claude 5.6又炸场，大模型天天都有“新王登基”](https://www.huxiu.com/article/4916299.html?f=rss)
-  - “保质期”越来越短
-- [实测Codex 应用预览：不用Mac，我在iPhone Duo 上复刻了iPod](https://www.huxiu.com/article/4918376.html?f=rss)
-- [2026地铁里程大洗牌，19城地铁“上新”](https://www.huxiu.com/article/4918373.html?f=rss)
-- [财政支出如何转化为居民的收入？](https://www.huxiu.com/article/4917668.html?f=rss)
-  - 关键词:有效、政府投资、转移支出、零基预算
-- [鸿茅药酒，不良反应“尚不明确”](https://www.huxiu.com/article/4918368.html?f=rss)
+- [“发起一次攻击，成本比一杯咖啡还便宜”，AI攻击潮来了](https://www.huxiu.com/article/4918799.html?f=rss)
+- [举报谭秦东的女校友，可能另有其人](https://www.huxiu.com/article/4918793.html?f=rss)
+- [闭源模型想把人类决胜机制也做成闭源的](https://www.huxiu.com/article/4918790.html?f=rss)
+- [券商迈入“两融困局”，谁更受困其中？](https://www.huxiu.com/article/4918789.html?f=rss)
+- [今年买车厘子为什么像开盲盒？](https://www.huxiu.com/article/4918786.html?f=rss)
+- [从地铁广告到企业工位，AI办公的钱被谁赚了？](https://www.huxiu.com/article/4918100.html?f=rss)
+  - AI办公怎么赚钱？
+- [冷酷世界，有情有义](https://www.huxiu.com/article/4918784.html?f=rss)
+- [回望2026，我们眼中的AI这一年](https://www.huxiu.com/article/4918781.html?f=rss)
+- [上下文是不是护城河，创业公司还有没有机会？一场Personal Agent 闭门会的八个争议](https://www.huxiu.com/article/4918760.html?f=rss)
+- [具身智能产业吹牛的人有点多？英伟达机器人研究员，回顾2026年1162篇论文之后](https://www.huxiu.com/article/4918771.html?f=rss)
 
 ## 澎湃新闻
 
